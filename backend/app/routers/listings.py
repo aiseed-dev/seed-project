@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-only
+# SPDX-License-Identifier: AGPL-3.0-or-later
 """出品 API(docs/03)。
 
 種苗法対応のバリデーションはここで行う:

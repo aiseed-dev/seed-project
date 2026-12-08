@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
 """商品台帳 xlsx から注文様式 xlsx を自動生成する。
 
 品番は入力規則(ドロップダウン)で選択、品種名・単価は自動表示。

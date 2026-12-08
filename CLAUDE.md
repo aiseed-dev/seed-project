@@ -24,8 +24,7 @@ CLAUDE.md にはそのディレクトリだけの決まりを書く。
 ## 共通の決まり
 
 - 手で打つ名前は短く、アンダースコアを使わない(複数語はハイフン)
-- 新規ソースの1行目に SPDX を書く。backend・apps は AGPL-3.0-only、
-  kit・admin・packages/core は MIT
+- 新規ソースの1行目に SPDX を書く。すべて `AGPL-3.0-or-later`
 - Python は 3.11 以上、ruff(format+lint)、型ヒント、pytest
 - コミットは小さく、日本語で「何を・なぜ」
 
@@ -37,7 +36,7 @@ CLAUDE.md にはそのディレクトリだけの決まりを書く。
 
 ## ライセンス
 
-- AGPL 部分(backend・apps)への PR は CLA なしで受ける(inbound=outbound。
-  `backend/LICENSING.md`)
-- 外部貢献を受け入れ始めた後は、AGPL のコードを非公開の aiseed へコピーしない
-  (packages/core は MIT なので使ってよい)
+- コードはすべて AGPL-3.0-or-later。iPhone・iPad の App Store 配布だけ
+  第7条の追加許可を付ける(`APPSTORE.md`、`backend/LICENSING.md`)
+- PR は CLA なしで受ける(inbound=outbound)
+- 非公開の統合アプリ aiseed は作らない(2026-12-08)。MIT で切り出す部分も作らない

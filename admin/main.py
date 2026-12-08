@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: AGPL-3.0-or-later
 """運営管理アプリ(docs/07)。左ナビ+メインペイン。
 
 起動: flet run --web --port 8550(localhost バインド)

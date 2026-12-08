@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-only
+# SPDX-License-Identifier: AGPL-3.0-or-later
 """SQLAlchemy モデルと schema.sql(=正)の突合。"""
 
 import psycopg

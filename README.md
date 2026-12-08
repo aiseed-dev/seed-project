@@ -8,12 +8,12 @@
 
 | パス | 内容 | ライセンス |
 |---|---|---|
-| `kit/` | ステップ1軽量キット(カタログHTML+注文Excel+請求書+PDF取込+在庫API) | MIT |
-| `backend/` | FastAPI + PostgreSQL + PocketBase 認証。仕様書の正 | AGPL-3.0-only |
-| `packages/core/` | Dart 共有パッケージ(APIクライアント・Session・配色・共通Widget) | MIT |
-| `apps/seed/` | 交換用アプリ(Flutter: 個人の交換・販売・譲渡) | AGPL-3.0-only(+ストア配布許可) |
-| `apps/shop/` | 販売用アプリ(Flutter: 店舗の出品管理・申込み対応) | AGPL-3.0-only(+ストア配布許可) |
-| `admin/` | 運営管理(Flet・DB直結。公開APIに管理系は無い) | MIT |
+| `kit/` | ステップ1軽量キット(カタログHTML+注文Excel+請求書+PDF取込+在庫API) | AGPL-3.0-or-later |
+| `backend/` | FastAPI + PostgreSQL + PocketBase 認証。仕様書の正 | AGPL-3.0-or-later |
+| `packages/core/` | Dart 共有パッケージ(APIクライアント・Session・配色・共通Widget) | AGPL-3.0-or-later(+App Store 追加許可) |
+| `apps/seed/` | 交換用アプリ(Flutter: 個人の交換・販売・譲渡) | AGPL-3.0-or-later(+App Store 追加許可) |
+| `apps/shop/` | 販売用アプリ(Flutter: 店舗の出品管理・申込み対応) | AGPL-3.0-or-later(+App Store 追加許可) |
+| `admin/` | 運営管理(Flet・DB直結。公開APIに管理系は無い) | AGPL-3.0-or-later |
 | `docs/` | 仕様書(reps/)・規約草案 | — |
 | (移動済み) | 調査原稿 `vegitage-data/` は aiseed-dev/vegitage リポジトリへ移動(2026-07-08。取込: `backend/scripts/vegimport.py`) | CC BY 4.0 |
 
@@ -52,11 +52,12 @@ cd ../vegitage/vegitage-data/web && python3 build.py
 
 ## コントリビュート
 
-- AGPL 部分(backend / apps)への **プルリクエストを歓迎します**。
-  貢献は同じライセンスで受け入れます(inbound=outbound。CLA 不要)
-- 交換用・販売用アプリの LICENSE には、App Store 等の配布規約との衝突を
-  避けるための**ストア配布の追加許可**(AGPLv3 第7条)を付す予定です
-  (文面は専門家レビュー中)
+- **プルリクエストを歓迎します**。コードはすべて AGPL-3.0-or-later で、
+  貢献も同じライセンスで受け入れます(inbound=outbound。CLA 不要)
+- iPhone・iPad の App Store 配布に限り、配布規約との衝突を避けるための
+  **追加許可**(AGPLv3 第7条)を付けています(`APPSTORE.md`。文面は
+  専門家レビュー前のたたき台)。iPhone 版に入るコードへの貢献は、
+  この追加許可も付けたものとして受け入れます
 - 実装ルールは各ディレクトリの `CLAUDE.md` を参照(命名・してはいけないこと)
 
 ## 運用

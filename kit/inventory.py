@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
 """店側在庫APIの最小実装(ステップ1の台帳から)。
 
 `GET /inventory` → [{"item_code": 品番, "qty": 在庫数}, ...]
@@ -5,7 +6,7 @@
 販売中=1 / それ以外=0 を返す(番号付き在庫表と同じ考え方)。
 
 起動: python inventory.py 台帳.xlsx --port 8801
-aiseed 側はこの標準HTTP+JSONを読む(在庫の正は店側)。
+アプリ側(backend 経由)はこの標準HTTP+JSONを読む(在庫の正は店側)。
 """
 
 from __future__ import annotations

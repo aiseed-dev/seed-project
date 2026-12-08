@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-only
+# SPDX-License-Identifier: AGPL-3.0-or-later
 """辞典記事 API(docs/03)。コンテンツは CC BY-SA 4.0。"""
 
 import uuid

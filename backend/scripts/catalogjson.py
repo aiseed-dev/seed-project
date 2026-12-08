@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-only
+# SPDX-License-Identifier: AGPL-3.0-or-later
 """静的配信用のカタログ JSON を生成する(docs/03)。
 
 品目・品種マスタ・辞典記事・店舗カタログ(出品の基本情報)を JSON に

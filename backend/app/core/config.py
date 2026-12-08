@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-only
+# SPDX-License-Identifier: AGPL-3.0-or-later
 """アプリ設定。環境変数(.env)で上書きできる。"""
 
 from functools import lru_cache

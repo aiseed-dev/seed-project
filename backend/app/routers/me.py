@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-only
+# SPDX-License-Identifier: AGPL-3.0-or-later
 """自分のプロフィール API(docs/03)。"""
 
 from fastapi import APIRouter, Depends

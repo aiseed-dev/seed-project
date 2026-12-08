@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: AGPL-3.0-or-later
 """店舗管理: 店舗の作成・スタッフ追加・有効/無効。契約と請求はアプリ外。"""
 
 import flet as ft

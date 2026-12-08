@@ -3,7 +3,7 @@ name = "seed-backend"
 version = "0.1.0"
 description = "種の交換アプリ バックエンド(FastAPI)"
 requires-python = ">=3.11"
-license = { text = "AGPL-3.0-only" }
+license = { text = "AGPL-3.0-or-later" }
 dependencies = [
     "pillow>=10",
     "python-multipart>=0.0.9",

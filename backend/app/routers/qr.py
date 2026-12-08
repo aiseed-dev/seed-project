@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-only
+# SPDX-License-Identifier: AGPL-3.0-or-later
 """QRコード生成(docs/03・公開)。紙・実物とアプリをつなぐ入口。
 
 中身はURLのみ。go_router のディープリンクで開く。

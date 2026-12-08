@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-only
+# SPDX-License-Identifier: AGPL-3.0-or-later
 """新規ソースの1行目に SPDX ヘッダがあることを検査する(CLAUDE.md)。
 
 CI やコミット前に `python scripts/spdxcheck.py` で実行する。
@@ -7,7 +7,7 @@ CI やコミット前に `python scripts/spdxcheck.py` で実行する。
 import sys
 from pathlib import Path
 
-HEADER = "# SPDX-License-Identifier: AGPL-3.0-only"
+HEADER = "# SPDX-License-Identifier: AGPL-3.0-or-later"
 TARGETS = ["app", "scripts", "tests"]
 
 

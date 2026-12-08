@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-only
+# SPDX-License-Identifier: AGPL-3.0-or-later
 """SQLAlchemy 2.0 のエンジンとセッション。
 
 モデル定義(Mapped[])は Phase 1 で schema.sql と突き合わせて実装する。

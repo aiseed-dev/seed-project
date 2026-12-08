@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-only
+# SPDX-License-Identifier: AGPL-3.0-or-later
 """出品 API: 正常系・認可・種苗法対応バリデーション。"""
 
 import httpx

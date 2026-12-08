@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: AGPL-3.0-or-later
 """ダッシュボード: 承認待ち・通報・全体の件数。"""
 
 import flet as ft

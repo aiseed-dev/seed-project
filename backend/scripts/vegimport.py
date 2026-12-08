@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-only
+# SPDX-License-Identifier: AGPL-3.0-or-later
 """vegitage-data(正本 Markdown)を辞典に取り込む。
 
 vegitage-data/web/<地域>/ の作物ごとの原稿(概要+history/cultivation/

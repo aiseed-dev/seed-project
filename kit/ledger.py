@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
 """商品台帳 xlsx の様式生成と読み取り。
 
 台帳(店の手元)が正。カタログ・注文様式・請求書はすべてここから派生する。

@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-only
+# SPDX-License-Identifier: AGPL-3.0-or-later
 """admin から使う業務ロジック(品種承認・却下・通報対応)。"""
 
 import httpx

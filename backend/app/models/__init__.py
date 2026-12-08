@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-only
+# SPDX-License-Identifier: AGPL-3.0-or-later
 """SQLAlchemy モデル。schema.sql が正(ずれたら schema.sql に合わせる)。"""
 
 from app.models.dictionary import Article, ArticlePhoto, Revision

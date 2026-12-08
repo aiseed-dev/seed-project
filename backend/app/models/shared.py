@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-only
+# SPDX-License-Identifier: AGPL-3.0-or-later
 """shared スキーマ(ユーザー・分類・品目・品種・店舗)。"""
 
 import datetime

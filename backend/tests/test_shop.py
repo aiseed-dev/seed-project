@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-only
+# SPDX-License-Identifier: AGPL-3.0-or-later
 """店舗スタッフ API: 取込・一括操作・申込み対応・エクスポート。"""
 
 import io

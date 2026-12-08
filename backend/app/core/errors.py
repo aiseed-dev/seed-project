@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-only
+# SPDX-License-Identifier: AGPL-3.0-or-later
 """エラー形式(docs/03): {"detail": "...", "code": "..."}"""
 
 from fastapi import FastAPI, Request

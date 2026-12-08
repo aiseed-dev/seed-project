@@ -1,4 +1,4 @@
-# CLAUDE.md — backend(FastAPI・AGPL-3.0-only)
+# CLAUDE.md — backend(FastAPI・AGPL-3.0-or-later)
 
 共通の決まりはリポジトリ直下の CLAUDE.md。
 

@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-only
+# SPDX-License-Identifier: AGPL-3.0-or-later
 """帳票の生成(openpyxl 直接生成)。店舗のエクスポートで使う。"""
 
 import csv

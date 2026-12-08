@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-only
+# SPDX-License-Identifier: AGPL-3.0-or-later
 """辞典のリビジョン承認フロー(editor API と admin アプリの双方から使う)。
 
 - 記事は品種と1:1。品種のマスタ承認時に記事枠を自動作成する

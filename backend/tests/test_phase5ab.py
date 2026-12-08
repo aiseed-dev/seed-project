@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-only
+# SPDX-License-Identifier: AGPL-3.0-or-later
 """Phase 5a/5b: QR・カタログJSON・生産物の表示義務。"""
 
 import datetime

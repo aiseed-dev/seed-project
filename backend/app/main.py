@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-only
+# SPDX-License-Identifier: AGPL-3.0-or-later
 """種の交換アプリ バックエンド(FastAPI)。
 
 Phase 1: 認証・分類・出品・品種検索。

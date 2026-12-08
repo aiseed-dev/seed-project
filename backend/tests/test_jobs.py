@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-only
+# SPDX-License-Identifier: AGPL-3.0-or-later
 """定期ジョブ: 期限切れ自動クローズと未読通知。"""
 
 import datetime

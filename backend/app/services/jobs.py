@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-only
+# SPDX-License-Identifier: AGPL-3.0-or-later
 """定期ジョブ(docs/03)。cron 等から scripts/jobs.py 経由で毎分実行する。
 
 - 申込みの期限切れ: requested のまま既定7日でexpired に自動クローズし、

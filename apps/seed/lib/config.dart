@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: AGPL-3.0-only
+// SPDX-License-Identifier: AGPL-3.0-or-later
 /// 接続先。ビルド時に --dart-define で上書きできる。
 const apiBase = String.fromEnvironment(
   'API_BASE',

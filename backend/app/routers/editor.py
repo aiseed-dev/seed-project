@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-only
+# SPDX-License-Identifier: AGPL-3.0-or-later
 """editor API(docs/03)。辞典リビジョン承認。外部協力者が使う唯一の管理系。
 
 役割付与は運営者が管理アプリで行う(role: editor / moderator / admin)。

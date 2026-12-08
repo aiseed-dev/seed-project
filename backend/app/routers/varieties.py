@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-only
+# SPDX-License-Identifier: AGPL-3.0-or-later
 """GET /varieties(公開・pg_trgm 検索)。"""
 
 import uuid

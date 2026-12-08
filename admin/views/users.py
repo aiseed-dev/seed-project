@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: AGPL-3.0-or-later
 """ユーザー管理: role 変更(editor 付与)・凍結/解除。"""
 
 import flet as ft

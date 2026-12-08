@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-only
+# SPDX-License-Identifier: AGPL-3.0-or-later
 """メール送信の集約(docs/03)。
 
 - 送信は localhost の Stalwart へ SMTP。環境変数で外部リレーに切替できる

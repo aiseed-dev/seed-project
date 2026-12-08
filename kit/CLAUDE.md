@@ -1,4 +1,4 @@
-# CLAUDE.md — kit(ステップ1軽量キット・MIT)
+# CLAUDE.md — kit(ステップ1軽量キット・AGPL-3.0-or-later)
 
 共通の決まりはリポジトリ直下の CLAUDE.md。
 仕様は `docs/reps/kit-v1/docs/step1.md`、使い方は `README.md`。

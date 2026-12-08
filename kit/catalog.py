@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
 """商品台帳 xlsx からカタログ HTML を生成する。
 
 カテゴリ別一覧(index.html)+品目ページ(items/品番.html)。

@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-only
+# SPDX-License-Identifier: AGPL-3.0-or-later
 """申込み API(docs/03)。カートから提供者ごとに送る取引の単位。
 
 申込番号はデータベース全体の通し番号(年+5桁連番、例 2026-00042)。

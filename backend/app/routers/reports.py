@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-only
+# SPDX-License-Identifier: AGPL-3.0-or-later
 """通報 API(docs/03)。事後審査方式の入口。対応は admin(DB直結)が行う。"""
 
 from fastapi import APIRouter, Depends

@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-only
+# SPDX-License-Identifier: AGPL-3.0-or-later
 """db/schema.sql を PostgreSQL に適用する(Phase 0 の初期化用)。
 
 マイグレーションは Phase 1 から alembic に移行する。

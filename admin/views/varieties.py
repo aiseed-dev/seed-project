@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: AGPL-3.0-or-later
 """品種マスタ承認。登録品種チェック(種苗法の法的判断)は運営者のみ。"""
 
 import flet as ft

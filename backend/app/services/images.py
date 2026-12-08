@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-only
+# SPDX-License-Identifier: AGPL-3.0-or-later
 """出品写真の保存。長辺 1600px に縮小してローカルディスクへ置く。"""
 
 import io

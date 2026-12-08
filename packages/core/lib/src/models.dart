@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: AGPL-3.0-or-later
 // モデル(fromJson 手書き。コード生成は使わない)。API 仕様の正は docs/03。
 
 class Category {

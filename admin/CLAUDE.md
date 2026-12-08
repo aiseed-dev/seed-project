@@ -1,4 +1,4 @@
-# CLAUDE.md — admin(Flet・MIT)
+# CLAUDE.md — admin(Flet・AGPL-3.0-or-later)
 
 共通の決まりはリポジトリ直下の CLAUDE.md。
 仕様は `docs/reps/admin-v1/docs/07_admin.md`。DB 直結で、運営者だけが使う。

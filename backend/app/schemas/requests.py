@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-only
+# SPDX-License-Identifier: AGPL-3.0-or-later
 """カート・申込み・メッセージ・評価・通報の入出力スキーマ(docs/03)。"""
 
 import datetime

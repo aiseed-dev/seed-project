@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: AGPL-3.0-or-later
 """通報キュー。registered_variety は最上部固定+赤ラベル。"""
 
 import uuid

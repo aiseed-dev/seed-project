@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-only
+# SPDX-License-Identifier: AGPL-3.0-or-later
 """店舗スタッフ API(docs/03)。shop_members 所属が前提。
 
 在庫は扱わない(在庫の正は店側。店側在庫API連携は Phase 5a)。

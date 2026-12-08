@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-only
+# SPDX-License-Identifier: AGPL-3.0-or-later
 """GET /categories(公開)。"""
 
 from fastapi import APIRouter, Depends

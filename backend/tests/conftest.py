@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-only
+# SPDX-License-Identifier: AGPL-3.0-or-later
 """テスト設定。ローカルの PostgreSQL に専用 DB(seed_test)を作って使う。"""
 
 import os

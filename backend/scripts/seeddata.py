@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-only
+# SPDX-License-Identifier: AGPL-3.0-or-later
 """デモ用シードデータ(docs/08 Phase 8)。
 
 伝統野菜30品種(承認済み)+出品50件+辞典記事10本+デモ店舗を投入する。

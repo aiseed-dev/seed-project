@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-only
+# SPDX-License-Identifier: AGPL-3.0-or-later
 """カート API(docs/03)。提供者ごとにグループ化して返す。"""
 
 import uuid

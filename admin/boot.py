@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: AGPL-3.0-or-later
 """backend(models / services)への接続。
 
 DB 直結・認証なし(アプリを起動できる=DB 認証情報を持つ運営者)。

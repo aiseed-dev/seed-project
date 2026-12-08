@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: AGPL-3.0-or-later
 import 'package:flutter/material.dart';
 
 /// docs/10 の配色。Widget での直接色指定は禁止し、必ずここを参照する。

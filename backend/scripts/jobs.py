@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-only
+# SPDX-License-Identifier: AGPL-3.0-or-later
 """定期ジョブの実行入口。cron で毎分: python scripts/jobs.py"""
 
 import sys

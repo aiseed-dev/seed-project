@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
 """受信した注文 xlsx を読み取り、注文台帳に記帳して請求書 xlsx を生成する。
 
 - 注文書は名前付きセル(注文_氏名 など・注文明細開始)で読む

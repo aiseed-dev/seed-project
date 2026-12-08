@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
 """カタログ PDF(たねの森様式)から商品台帳 xlsx を生成する。
 
 データ源は2系統を突き合わせる:

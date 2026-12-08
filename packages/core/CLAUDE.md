@@ -1,4 +1,4 @@
-# CLAUDE.md — core(Dart 共有パッケージ・MIT)
+# CLAUDE.md — core(Dart 共有パッケージ・AGPL-3.0-or-later)
 
 共通の決まりはリポジトリ直下の CLAUDE.md。
 API の正は `docs/reps/backend-v1/docs/03_api_spec.md`。
@@ -8,7 +8,7 @@ API の正は `docs/reps/backend-v1/docs/03_api_spec.md`。
 配管だけを置く: api_client / models / session / constants(docs/10 の配色)/
 共通 Widget(ListingCard・TypeBadge・DesignText など最小限)。
 画面・ナビゲーション・go_router の設定は各アプリに置く(アプリ独立の原則)。
-seed・shop・aiseed のどれか専用のコードも各アプリに置く。
+seed・shop のどちらか専用のコードも各アプリに置く。
 
 ## 規約
 

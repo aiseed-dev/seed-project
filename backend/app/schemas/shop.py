@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-only
+# SPDX-License-Identifier: AGPL-3.0-or-later
 """店舗スタッフ API の入出力スキーマ(docs/03)。"""
 
 import uuid

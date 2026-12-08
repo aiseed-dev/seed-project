@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-only
+# SPDX-License-Identifier: AGPL-3.0-or-later
 """dictionary スキーマ(辞典記事・リビジョン・記事写真)。"""
 
 import datetime

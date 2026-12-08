@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-only
+# SPDX-License-Identifier: AGPL-3.0-or-later
 """申込みフロー: 採番・状態遷移・メッセージ・評価・通報。"""
 
 import httpx

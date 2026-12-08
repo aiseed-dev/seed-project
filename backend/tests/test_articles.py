@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-only
+# SPDX-License-Identifier: AGPL-3.0-or-later
 """辞典: 提案受付・editor 承認(difflib差分)・エクスポート。"""
 
 import httpx

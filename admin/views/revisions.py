@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: AGPL-3.0-or-later
 """辞典リビジョン承認(difflib の差分表示は backend の services を共有)。"""
 
 import flet as ft

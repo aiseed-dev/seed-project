@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-only
+# SPDX-License-Identifier: AGPL-3.0-or-later
 """品種提案(出品画面の自由入力から品種マスタへの pending 提案)。
 
 登録品種チェックの緩和・スキップは禁止(CLAUDE.md)。

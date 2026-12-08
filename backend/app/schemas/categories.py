@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-only
+# SPDX-License-Identifier: AGPL-3.0-or-later
 """分類の出力スキーマ。"""
 
 from pydantic import BaseModel, ConfigDict
