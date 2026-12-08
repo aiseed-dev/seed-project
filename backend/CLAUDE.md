@@ -1,47 +1,39 @@
-# CLAUDE.md — backend(AGPL-3.0)
+# CLAUDE.md — backend(FastAPI・AGPL-3.0-only)
 
-実装前に README → docs/01 → 該当仕様の順に読む。仕様に無い判断は
-推測せず選択肢を提示して確認。schema.sql と SQLAlchemy モデルが
-ずれたら schema.sql が正。
+共通の決まりはリポジトリ直下の CLAUDE.md。
 
-## 命名規約
-手で打つ名前は短く、アンダースコアを使わない(複数語はハイフン)。
-Python モジュールは小文字で短く。ドキュメントは NN_name.md。
+## 読む順
+
+1. `README.md`
+2. `docs/reps/backend-v1/docs/01_requirements.md`
+3. 作業に関係する仕様(`03_api_spec.md`、`08_implementation_plan.md` など)
+
+`db/schema.sql` と SQLAlchemy モデルがずれたら schema.sql が正。
 
 ## 構成
-app/{main.py, core/(設定・DB・PocketBaseトークン検証),
-models/, schemas/, routers/(listings, cart, requests, varieties,
-crops, editor, shop, qr), services/(mail, 品種提案, 台帳xlsx, QR)}
-tests/ alembic/ db/schema.sql deploy/
+
+- `app/main.py`: ルーターの登録(API の一覧はここの `include_router`)
+- `app/core/`: 設定・DB・PocketBase トークン検証・エラー
+- `app/models/` `app/schemas/` `app/routers/` `app/services/`
+- `db/schema.sql`、`deploy/`(Caddy・systemd・nftables・バックアップ)、`scripts/`、`tests/`
 
 ## Python 規約
-- Python 3.12+ / FastAPI / SQLAlchemy 2.0(Mapped[])/ Pydantic v2
-- ruff format+lint、型ヒント必須(Any 原則禁止)
-- pytest + httpx.AsyncClient。ルーター単位で正常系・認可・
-  バリデーションを最低限
-- DB アクセスは必要ならサービス層へ。過剰な抽象化はしない
-  (リポジトリパターン等は導入しない)
-- メールは services/mail.py に集約(localhost の Stalwart へ SMTP。
-  環境変数で外部リレー切替)
-- 帳票は xlsx(openpyxl)直接生成。QR は segno
-- 画像はローカルディスク(/srv/seed/images/、開発時 ./data/images/)。
-  DB にはパスのみ
-- 認証: PocketBase トークンを Bearer で受けミドルウェアで検証
-  (docs/03)。閲覧系は認証不要
 
-## ライセンスヘッダ
-新規ソースの1行目に SPDX: AGPL-3.0-only。
-外部コントリビュートは CLA 同意なしにマージしない(LICENSING.md)。
+- FastAPI / SQLAlchemy 2.0(`Mapped[]`)/ Pydantic v2
+- 型ヒントを付け、`Any` は使わない
+- テストは pytest + httpx.AsyncClient。ルーターごとに正常系・認可・バリデーションを最低限
+- DB アクセスは必要ならサービス層へ。リポジトリパターン等の抽象化は入れない
+- メールは `services/mail.py` に集める(localhost の Stalwart へ SMTP。環境変数で外部リレーに切替)
+- 帳票は openpyxl で xlsx を直接作る。QR は segno
+- 画像はローカルディスク(`/srv/seed/images/`、開発時 `./data/images/`)に置き、DB にはパスだけ
+- 認証は PocketBase トークンを Bearer で受け、ミドルウェアで検証する(03_api_spec)。閲覧系は認証なし
 
-## 実装の進め方
-docs/08 のフェーズ順(kit はキットのリポジトリで先行)。フェーズを
-飛ばさない。各フェーズ完了時にテストが通ってからコミット。
-コミットは小さく、日本語で「何を・なぜ」。
+## 進め方
 
-## してはいけないこと
-- 決済機能・エスクロー機能の実装(作らないことが仕様)
-- 在庫の保持・減算の実装(在庫の正は店側。店側在庫API参照。docs/03)
-- 登録品種チェックの緩和・スキップ
-- PocketBase への業務データ保存(身元のみ)
-- docs/ にないエンドポイントの追加実装
-- /admin/* /staff/* の公開APIの実装(admin は DB直結の別リポジトリ)
+テストが通ってからコミットする。SPDX は `python scripts/spdxcheck.py` で検査する。
+
+## backend で守ること
+
+- 登録品種チェックを緩めない・飛ばさない(種苗法対応がこのアプリの要)
+- PocketBase には身元だけを置き、業務データは PostgreSQL に置く
+- `/admin/*` `/staff/*` の公開 API は作らない。運営管理は admin/ が DB 直結で行う(攻撃面を増やさない)
