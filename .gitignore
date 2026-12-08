@@ -32,3 +32,8 @@ kit/data/
 
 # vegitage-data の静的サイトはビルド生成物(正本は web/<地域>/ の Markdown)
 vegitage-data/web/site/
+
+.flet/
+
+# Dart / Flutter の生成物
+.dart_tool/
