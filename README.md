@@ -1,5 +1,9 @@
 # 種の交換アプリ(seed-project)
 
+> **このリポジトリは [aiseed-dev/seed](https://github.com/aiseed-dev/seed) の
+> [`exchange/`](https://github.com/aiseed-dev/seed/tree/main/exchange) に移りました(2026-12-08)。**
+> ここはアーカイブで、これ以上は更新しません。プルリクエストと issue は seed へ。
+
 固定種・在来種の種苗を個人間・店舗で交換・販売できるコミュニティアプリ群。
 出品が伝統野菜辞典を育てる構造を持ち、**種苗法対応**(登録品種の出品ブロック・
 指定種苗の表示義務)を最大の特徴とする。仕様書一式は `docs/reps/` にある。
