@@ -8,7 +8,7 @@
 PRODUCT_NAME = seed
 
 // The application's bundle identifier
-PRODUCT_BUNDLE_IDENTIFIER = dev.aiseed.seed
+PRODUCT_BUNDLE_IDENTIFIER = dev.aiseed.exchange
 
 // The copyright displayed in application information
 PRODUCT_COPYRIGHT = Copyright © 2026 dev.aiseed. All rights reserved.

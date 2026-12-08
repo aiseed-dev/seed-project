@@ -1,4 +1,4 @@
-package dev.aiseed.seed
+package dev.aiseed.exchange
 
 import io.flutter.embedding.android.FlutterActivity
 
